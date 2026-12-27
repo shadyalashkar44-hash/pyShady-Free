@@ -1,0 +1,4 @@
+title: Join Categories
+tooltip: >
+  Joins every element of one category with every touching element of another (e.g. Walls + Floors, Wall finishes + Walls, Skirting + Wall finishes), with the cut order you choose. Filter by level, whole model or active view. Elements owned by others are skipped; Stop now keeps what is joined, Cancel undoes the run.
+author: Shady

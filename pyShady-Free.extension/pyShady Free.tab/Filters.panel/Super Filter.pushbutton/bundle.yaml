@@ -1,0 +1,4 @@
+title: Super Filter
+tooltip: >
+  Finds elements by their parameter values, then selects, deletes, changes type or edits a parameter on all of them. Tags can be filtered by the element they tag.
+author: Shady

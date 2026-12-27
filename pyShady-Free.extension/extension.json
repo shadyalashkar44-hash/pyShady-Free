@@ -1,0 +1,14 @@
+{
+    "builtin": "False",
+    "default_enabled": "True",
+    "type": "extension",
+    "rocket_mode_compatible": "True",
+    "name": "pyShady-Free",
+    "description": "Free Revit tools for architects: Openings Sheet, Super Filter and Join Categories.",
+    "author": "Shady Alashkar",
+    "author_profile": "https://github.com/shadyalashkar44-hash",
+    "url": "",
+    "website": "",
+    "image": "",
+    "dependencies": []
+}
